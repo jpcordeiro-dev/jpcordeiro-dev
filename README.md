@@ -18,11 +18,16 @@ Página pública que apresenta o serviço e leva o cliente à abertura da ordem 
 Trabalho acadêmico em grupo com as mesmas regras de negócio nos paradigmas estruturado e orientado a objetos, com testes que comparam as três versões.<br>
 `Python` `C` `pytest`
 
+## Desenvolvimento com IA
+
+Uso o Claude Code como ferramenta de trabalho, da implementação aos testes e à documentação. Defino as regras de negócio e as prioridades, acompanho as entregas e valido o resultado com testes automatizados e no uso real.
+
 ## Tecnologias
 
 - **Linguagens:** Python, JavaScript, TypeScript, SQL e C
 - **Web e dados:** Flask, React, Node.js e PostgreSQL
 - **Ferramentas:** Git, Docker e pytest
+- **IA no desenvolvimento:** Claude Code e engenharia de prompt
 
 ## Contato
 
