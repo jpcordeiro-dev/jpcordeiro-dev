@@ -15,7 +15,7 @@ Página pública que apresenta o serviço e leva o cliente à abertura da ordem 
 `React` `TypeScript` `Tailwind CSS`
 
 **[Locadora de veículos](https://github.com/jpcordeiro-dev/locadora-de-veiculos)**<br>
-As mesmas regras de negócio nos paradigmas estruturado e orientado a objetos, com testes que comparam as três versões.<br>
+Trabalho acadêmico em grupo com as mesmas regras de negócio nos paradigmas estruturado e orientado a objetos, com testes que comparam as três versões.<br>
 `Python` `C` `pytest`
 
 ## Tecnologias
